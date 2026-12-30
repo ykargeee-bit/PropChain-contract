@@ -1,5 +1,5 @@
 # 🛡️ Automated Security & Mutation Audit Log
-Generated on: Tue Dec 29 09:18:01 UTC 2026
+Generated on: Wed Dec 30 09:08:39 UTC 2026
 ---
 ## 📦 Dependency License & Advisory Checks (cargo-deny)
 ```text
@@ -22,7 +22,7 @@ cargo-deny failed or flagged warnings
 [0m[0m[1m[31mDate:     [0m 2026-11-29
 [0m[0m[1m[31mID:       [0m RUSTSEC-2026-0620
 [0m[0m[1m[31mURL:      [0m https://rustsec.org/advisories/RUSTSEC-2026-0620
-[0m[0m[1m[31mSolution: [0m Upgrade to >=5.1.0
+[0m[0m[1m[31mSolution: [0m Upgrade to >=4.1.4, <4.2.0 OR >=5.1.0
 
 [0m[0m[1m[31mCrate:    [0m curve25519-dalek
 [0m[0m[1m[31mVersion:  [0m 4.1.3
@@ -30,7 +30,7 @@ cargo-deny failed or flagged warnings
 [0m[0m[1m[31mDate:     [0m 2026-11-29
 [0m[0m[1m[31mID:       [0m RUSTSEC-2026-0620
 [0m[0m[1m[31mURL:      [0m https://rustsec.org/advisories/RUSTSEC-2026-0620
-[0m[0m[1m[31mSolution: [0m Upgrade to >=5.1.0
+[0m[0m[1m[31mSolution: [0m Upgrade to >=4.1.4, <4.2.0 OR >=5.1.0
 
 [0m[0m[1m[31mCrate:    [0m h2
 [0m[0m[1m[31mVersion:  [0m 0.3.27
